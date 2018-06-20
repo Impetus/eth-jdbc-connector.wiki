@@ -4,7 +4,7 @@ It supports Querying over blocks and transactions associated to each block.
 
 # Connection and Querying
 
-- Check [how to connect](http://git-impetus.impetus.co.in/RND-LABS/eth-jdbc-connector/wikis/how-to-connect) to ethereum
+- Check [how to connect](https://github.com/Impetus/eth-jdbc-connector/wiki/Ethereum-Connection-Details) to ethereum
 - [Supported queries](http://git-impetus.impetus.co.in/RND-LABS/eth-jdbc-connector/wikis/jdbc-querying)
 
 About Us
