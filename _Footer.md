@@ -1,1 +1,1 @@
-git clone https://github.com/Impetus/eth-jdbc-connector.git
+ 
