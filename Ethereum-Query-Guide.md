@@ -6,13 +6,13 @@ The structure of these tables are as shown in tables 2.1 and 2.2.
 
 **Column Name** | **Column Description**
 --- | ---
-blockhash | Hash of the block
-blocknumber | Block where transaction is stored
+_**blockhash**_ | Hash of the block
+**blocknumber** | Block where transaction is stored
 creates |
 from | Source wallet address
 gas | Gas provided by the sender
 gasprice | Amount in ether per unit of gas
-hash | Hash of the transaction
+_**hash**_ | Hash of the transaction
 input | The data sent along with transaction
 nonce | Numeric value to identify unique transactions
 publickey |
@@ -28,8 +28,8 @@ value | Value of the transaction
 
 Column Name | Column Description
 --- | ---
-blocknumber | Height of the block in the ledger
-hash | Hash of the current block
+**blocknumber** | Height of the block in the ledger
+_**hash**_ | Hash of the current block
 parenthash | Hash of the parent block
 nonce | Hash of the generated proof of work
 sha3uncles | SHA3 of the uncles data in the current block
@@ -64,8 +64,8 @@ Clauses supported with select query are :
 
 There are 3 types of filter conditions in where clause:
 
-- Range -> Operators like >,<,= etc. can be used (defined in bold in table 2.1 and 2.2)
-- Direct query-> Only = operator can be used(underlined in table 2.1 and 2.2)
+- Range -> Operators like >,<,= etc. can be used (defined in **bold** in table 2.1 and 2.2)
+- Direct query-> Only = operator can be used(defined in _**bold and italic**_ in table 2.1 and 2.2)
 - Other filters-> filtering on the columns which can’t be queried though directly by ethereum API’s 
 
 **Note:** Support for select query without where clause is not added in this release as it requires fetching huge amount of data. Also some other where conditions which requires fetching huge amount of data can’t be queried.
