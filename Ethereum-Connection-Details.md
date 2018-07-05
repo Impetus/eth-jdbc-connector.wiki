@@ -11,7 +11,7 @@ Before creating connection ethereum JDBC Driver class needs to be registered.
 
     Class.forName("com.impetus.eth.jdbc.EthDriver");
 
-Ethereum JDBC supports connection to ethereum network in two ways:
+Ethereum JDBC supports connection to ethereum network in three ways:
 
 ### 1. RPC
 
@@ -43,7 +43,7 @@ Code snippet-
 
 ### 2. INFURA
 
-User needs to provide its token along with infura end point url as a part of JDBC URL. 
+User needs to provide it's token along with infura end point url as a part of JDBC URL. 
 
 Sample URL-
 
