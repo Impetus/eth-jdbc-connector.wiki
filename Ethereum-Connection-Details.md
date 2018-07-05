@@ -23,7 +23,7 @@ Sample URL-
 
 Code snippet-
 
-    String url =” jdbc:blkchn:ethereum://localhost:8545”;
+    String url ="jdbc:blkchn:ethereum://localhost:8545";
     Connection conn = DriverManager.getConnection(url,null);
 
 ### 2. IPC
@@ -38,7 +38,7 @@ Sample URL-
 
 Code snippet-
 
-    String url =” jdbc:blkchn:ethereum:///local/path/to/geth.ipc”;
+    String url ="jdbc:blkchn:ethereum:///local/path/to/geth.ipc";
     Connection conn = DriverManager.getConnection(url, null);
 
 ### 2. INFURA
@@ -51,7 +51,7 @@ Sample URL-
 
 Code snippet-
 
-    String url =” jdbc:blkchn:ethereum://ropsten.infura.io/1234”;
+    String url ="jdbc:blkchn:ethereum://ropsten.infura.io/1234";
     Connection conn = DriverManager.getConnection(url, null);
 
 **Note:-**
