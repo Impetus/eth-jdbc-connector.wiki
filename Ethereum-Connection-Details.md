@@ -41,6 +41,19 @@ Code snippet-
     String url =” jdbc:blkchn:ethereum:///local/path/to/geth.ipc”;
     Connection conn = DriverManager.getConnection(url, null);
 
+### 2. INFURA
+
+User needs to provide its token along with infura end point url as a part of JDBC URL. 
+
+Sample URL-
+
+    jdbc:blkchn:ethereum://<INFURA_END_POINT_URL>/<USER_TOKEN>
+
+Code snippet-
+
+    String url =” jdbc:blkchn:ethereum://ropsten.infura.io/1234”;
+    Connection conn = DriverManager.getConnection(url, null);
+
 **Note:-**
 
 In case of insert query user needs to create connection with its wallet credentials.
