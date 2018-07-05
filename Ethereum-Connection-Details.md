@@ -1,9 +1,10 @@
 # Connection
 
-There are two ways to create a JDBC Connection:
+There are three ways to create a JDBC Connection:
 
 - IPC
 - RPC
+- [Infura](https://infura.io)
 
 
 Before creating connection ethereum JDBC Driver class needs to be registered.
