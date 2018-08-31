@@ -1,5 +1,3 @@
-# Query Smart Contract
-
 These are the Smart Contract features supported by driver : 
 
 - DEPLOY
@@ -30,7 +28,9 @@ $ web3j solidity generate <inputDirectory>/<filename>.bin <inputDirectory>/<file
 
 # DEPLOY
 
-Now you can and deploy your smart contract:
+Now you can deploy your smart contract.
+
+The query syntax for smart contract deployment is as below- 
 ```sql
 DEPLOY SMARTCONTRACT '<classpath_java_wrapper>'(<parameterList>) AND WITHASYNC true
 ```
@@ -38,7 +38,7 @@ DEPLOY SMARTCONTRACT '<classpath_java_wrapper>'(<parameterList>) AND WITHASYNC t
 
 **Note:** <classpath_wrapper_class> is the classpath of the wrapper class, and this classpath should present in your project.
 
-**Examples:**
+**Example:**
 ```java
 String url = "jdbc:blkchn:ethereum://127.0.0.1:8545";
 String driverClass = "com.impetus.eth.jdbc.EthDriver";
@@ -59,7 +59,8 @@ if(retBool) {
 ```
 # CALL
 
-Now you can call any of smart-contract's function:
+Query syntax for calling any smart contract function as below-
+
 ```sql
 CALL <funtionName> (<parameterList>) USE SMARTCONTRACT '<classpath_java_wrapper>' WITH ADDRESS '<smartcontract_address_in_BlockChain>' AND WITHASYNC true
 ```
