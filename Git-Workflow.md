@@ -41,7 +41,42 @@ mvn verify -P integration-test
 ### Create a pull request.
 https://help.github.com/articles/creating-a-pull-request/
  
+---------------
 
+# Steps to rebase branch with master
+
+Execute following commands in the branch to be rebased.
+
+```
+git rebase master
+```
+Resolve the conflicts if any.
+
+```
+git add <files resolved>
+git rebase --continue
+```
+Continue above steps for every conflict arised.
+
+Merge remote branch to your local one.
+
+```
+git pull origin <branch>
+```
+
+If conflict arises, resolve it and execute below two commands.
+
+```
+git add <resolved files>
+git commit -m "<commit message>"
+```
+
+Push your local changes to remote using below command.
+
+```
+git push -u origin <branch>
+```
+----------------
 
 # Steps for merging pull request for repository maintainer
  
