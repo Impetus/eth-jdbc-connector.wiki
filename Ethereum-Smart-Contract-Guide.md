@@ -108,4 +108,4 @@ Supported types
 
 **Note:** Empty list must contain the type of the list, passed as string in angular braces.
 
-**Note:** List should contains same type of data values.
+**Note:** List should contain same type of data values.
