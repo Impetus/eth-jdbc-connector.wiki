@@ -67,7 +67,7 @@ CALL <funtionName> (<parameterList>) USE SMARTCONTRACT '<classpath_java_wrapper>
 **Note:** "AND WITHASYNC true" is optional, if true, will return the CompletableFuture else it will return object value.
 
 
-**Examples:**
+**Example:**
 ```java
 String query = "CALL <functionName> (<parameterList>) USE SMARTCONTRACT '<classpath_java_wrapper>' WITH ADDRESS '<smartcontract_address_in_BlockChain>' AND WITHASYNC true";
 Class.forName(driverClass);
