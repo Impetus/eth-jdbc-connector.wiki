@@ -4,6 +4,7 @@ Integration of spark with ethereum  has been done in two ways-
 [Spark](https://spark.apache.org/) provides a way to connect to other data sources via [JDBC](https://spark.apache.org/docs/2.0.0/sql-programming-guide.html#jdbc-to-other-databases). We can use this feature to connect to ethereum network through ethereum jdbc driver.
 
 Refer below link for detailed information-
+
 [Ethereum JDBC with Spark](https://github.com/Impetus/eth-jdbc-connector/wiki/Ethereum-JDBC-with-Spark)
 
 ### 2. Ethereum spark connector
