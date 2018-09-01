@@ -4,7 +4,7 @@ Just add ethereum jdbc driver dependency in your application and you are ready t
 To know the basics of how to use any JDBC driver with spark, you can refer the below link (referred from spark documentation)          
 [Spark-JDBC to other datasources](https://spark.apache.org/docs/2.0.0/sql-programming-guide.html#jdbc-to-other-databases)
 
-### Prerequisite 
+### Register ethereum JDBC Dialect
 You need to register the ethereum JDBC Dialect before any read/write operation. This dialect extends the JdbcDialect provided by spark and maps that ethereum data types to supported spark data types.
 
 you can get the [etherem jdbcDialect](https://github.com/Impetus/eth-jdbc-connector/blob/master/eth-spark-connector/src/main/scala/com/impetus/eth/spark/sql/JdbcDielect/EthereumDialect.scala) and register as below-
