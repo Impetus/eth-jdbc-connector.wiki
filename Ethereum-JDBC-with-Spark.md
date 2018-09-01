@@ -29,9 +29,9 @@ Refer below code snippet for reading from ethereum tables and storing as spark d
 ```
 ## Save DataFrame
 
-If you want to transfer ethers to multiples recipient/ multiple transaction to single recipient , you can create data frame and initiate all the transactions in a single call.
+If you want to transfer ethers to multiples recipient/ multiple transaction to single recipient , you can create DataFrame and initiate all the transactions in a single call.
 
-create data frame with transaction details ( one transaction each row) -
+create DataFrame with transaction details ( one transaction each row) -
 
 Refer below code snippet -
 
@@ -44,7 +44,7 @@ Refer below code snippet -
 
     case class Transaction(toAddress: String, value: Double, unit: String, asyc: Boolean)
 ```
-Refer below code snippet for initiating all the transactions stored in created data frame. 
+Refer below code snippet for initiating all the transactions stored in created DataFrame. 
 
 ```scala
     val prop = new Properties();
