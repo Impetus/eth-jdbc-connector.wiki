@@ -1,4 +1,5 @@
 As spark provides support of reading from and writing to JDBC data sources, you can use ethereum JDBC driver as one of that kind.
+Just add ethereum jdbc driver dependency in your application and you are ready to explore. 
 
 To know the basics of how to use any JDBC driver with spark, you can refer the below link (referred from spark documentation)          
 [Spark-JDBC to other datasources](https://spark.apache.org/docs/2.0.0/sql-programming-guide.html#jdbc-to-other-databases)
