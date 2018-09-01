@@ -56,3 +56,4 @@ Refer below code snippet for initiating all the transactions stored in created d
     txnDF.write.mode(SaveMode.Append).option("driver", 
     "com.impetus.eth.jdbc.EthDriver").jdbc("jdbc:blkchn:ethereum://ropsten.infura.io/1234", "transaction", prop);
 ```
+**Note**- Always use SaveMode.Append
