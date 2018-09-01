@@ -8,7 +8,7 @@
 </a></li>
       <li><a href="https://github.com/Impetus/eth-jdbc-connector/wiki/Ethereum-Smart-Contract-Guide">Ethereum Smart Contract Guide
 </a></li>
-      <li><a href="https://github.com/Impetus/eth-jdbc-connector/wiki/Batch-Transaction">Batch-Transaction
+      <li><a href="https://github.com/Impetus/eth-jdbc-connector/wiki/Batch-Transaction">Batch Transaction
 </a></li>
     </ul>
   <li><a href="https://github.com/Impetus/eth-jdbc-connector/wiki/Ethereum-with-Spark">Ethereum with Spark
