@@ -9,3 +9,7 @@ Refer below link for detailed information-
 
 ### 2. Ethereum spark connector
 We have build a connector which will use [Spark](https://spark.apache.org/) for query processing in a distributed manner. 
+
+Refer below link for detailed informantion
+
+[Ethereum Spark Connector](https://github.com/Impetus/eth-jdbc-connector/wiki/Ethereum-Spark-Connector)
