@@ -29,7 +29,7 @@ Refer below code snippet for reading from ethereum tables and storing as spark d
 ```
 ## Save DataFrame
 
-If you want to transfer ethers to multiples recipient/ multiple transaction to single recipient , you can create DataFrame and initiate all the transactions in a single call.
+If you want to transfer ethers to multiple recipients/ multiple transactions to single recipient , you can create DataFrame and initiate all the transactions in a single call.
 
 create DataFrame with transaction details ( one transaction each row) -
 
