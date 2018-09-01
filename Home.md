@@ -6,7 +6,7 @@ It supports Querying over blocks and transactions associated to each block.
 
 - Check [how to connect](https://github.com/Impetus/eth-jdbc-connector/wiki/Ethereum-Connection-Details) to ethereum
 - [Supported queries](https://github.com/Impetus/eth-jdbc-connector/wiki/Ethereum-Query-Guide)
--[Batch Transaction](https://github.com/Impetus/eth-jdbc-connector/wiki/Batch-Transaction)
+- [Batch Transaction](https://github.com/Impetus/eth-jdbc-connector/wiki/Batch-Transaction)
 
 About Us
 ========
