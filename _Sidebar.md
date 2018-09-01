@@ -6,7 +6,7 @@
 </a></li>
       <li><a href="https://github.com/Impetus/eth-jdbc-connector/wiki/Ethereum-Query-Guide">Ethereum Query Guide
 </a></li>
-      <li><a href="https://github.com/Impetus/eth-jdbc-connector/wiki/Ethereum-Smart-Contract-Guide">Ethereum-Smart-Contract-Guide
+      <li><a href="https://github.com/Impetus/eth-jdbc-connector/wiki/Ethereum-Smart-Contract-Guide">Ethereum Smart Contract Guide
 </a></li>
       <li><a href="https://github.com/Impetus/eth-jdbc-connector/wiki/Batch-Transaction">Batch-Transaction
 </a></li>
